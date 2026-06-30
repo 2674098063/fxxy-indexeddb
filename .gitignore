@@ -19,6 +19,9 @@ pnpm-debug.log*
 .env
 .env.*
 !.env.example
+
+# npm 鉴权（含 authToken，绝不可提交）
+.npmrc
 .history/
 
 # 编辑器 / IDE
