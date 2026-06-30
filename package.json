@@ -1,0 +1,27 @@
+{
+  "name": "fxxy-indexeddb",
+  "version": "0.0.1",
+  "description": "indexedDB 封装：支持动态升级 stores、空闲自动关闭、批量原子操作",
+  "main": "index.js",
+  "module": "dist/index.mjs",
+  "browser": "dist/index.min.js",
+  "unpkg": "dist/index.min.js",
+  "jsdelivr": "dist/index.min.js",
+  "files": [
+    "index.js",
+    "build.js",
+    "dist/",
+    "README.md"
+  ],
+  "scripts": {
+    "clean": "node build.js clean",
+    "build:esm": "node build.js esm",
+    "build:min": "node build.js min",
+    "build": "node build.js",
+    "watch": "node build.js watch",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["indexeddb", "database", "storage", "promise", "browser"],
+  "license": "ISC"
+}

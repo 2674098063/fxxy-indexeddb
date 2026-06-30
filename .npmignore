@@ -1,0 +1,57 @@
+# 说明：package.json 已通过 "files" 字段白名单发布，本文件仅作双保险，
+# 排除常见不应进入包内的文件。
+
+# 源码与配置
+src/
+test/
+tests/
+__tests__/
+*.test.js
+*.spec.js
+*.test.ts
+*.spec.ts
+
+# 配置文件
+.gitignore
+.npmignore
+.editorconfig
+.eslintrc*
+.prettierrc*
+babel.config.*
+webpack.config.*
+rollup.config.*
+vite.config.*
+jest.config.*
+vitest.config.*
+tsconfig.json
+jsconfig.json
+
+# 文档与示例（README 由 npm 自动包含，无需排除）
+CONTRIBUTING.md
+CHANGELOG.md
+LICENSE.md
+
+# 开发依赖与临时构建产物
+# 注意：dist/ 是发布产物，由 package.json 的 files 字段包含，此处不可排除
+node_modules/
+build/
+*.tsbuildinfo
+
+# 编辑器 / IDE / 系统
+.vscode/
+.idea/
+.history/
+.DS_Store
+Thumbs.db
+
+# 日志与临时
+*.log
+*.tgz
+coverage/
+.cache/
+
+# CI 与脚本
+.github/
+.gitlab-ci.yml
+.travis.yml
+.circleci/
